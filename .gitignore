@@ -1,0 +1,26 @@
+# Environment files — never commit secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# n8n-mcp runtime data
+n8n-mcp/data/nodes.db-shm
+n8n-mcp/data/nodes.db-wal
+n8n-mcp/coverage.json
+n8n-mcp/fetch_log.txt
+n8n-mcp/test-output.txt
+
+# Third-party tools (managed separately, not agency code)
+n8n-mcp/
+n8n-skills/
+
+# OS
+.DS_Store
+Thumbs.db

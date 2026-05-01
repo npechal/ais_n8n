@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "n8n": {
+      "command": "node",
+      "args": ["D:/_AIS+/n8n_workflows/n8n-mcp/start-mcp.js"]
+    }
+  }
+}

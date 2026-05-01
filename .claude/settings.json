@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__n8n__*",
+      "Bash(node *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
